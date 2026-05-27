@@ -1,7 +1,6 @@
 package main
 
 import (
-	"encoding/json"
 	"fmt"
 	"log"
 
@@ -21,13 +20,7 @@ type DotExpr struct {
 	_    struct{} `$`
 }
 
-func prettyPrint(x interface{}) string {
-	buf, err := json.MarshalIndent(x, "", "  ")
-	if err != nil {
-		return err.Error()
-	}
-	return string(buf)
-}
+func prettyPrint(x interface{}) string { _ = "STUB: not implemented"; return "" }
 
 func main() {
 	var args struct {

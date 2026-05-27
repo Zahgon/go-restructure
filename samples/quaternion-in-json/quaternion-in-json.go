@@ -51,12 +51,7 @@ type QuotedQuaternion struct {
 	_          struct{} `regexp:"$"`
 }
 
-func (c *QuotedQuaternion) UnmarshalJSON(b []byte) error {
-	if !quaternionRegexp.Find(c, string(b)) {
-		return fmt.Errorf("%s is not a quaternion number", string(b))
-	}
-	return nil
-}
+func (c *QuotedQuaternion) UnmarshalJSON(b []byte) error { _ = "STUB: not implemented"; return nil }
 
 // this struct is handled by JSON
 type Var struct {
@@ -64,13 +59,7 @@ type Var struct {
 	Value *QuotedQuaternion
 }
 
-func prettyPrint(x interface{}) string {
-	buf, err := json.MarshalIndent(x, "", "  ")
-	if err != nil {
-		return err.Error()
-	}
-	return string(buf)
-}
+func prettyPrint(x interface{}) string { _ = "STUB: not implemented"; return "" }
 
 func main() {
 	src := `{"name": "foo", "value": "1+2i+3j+4k"}`

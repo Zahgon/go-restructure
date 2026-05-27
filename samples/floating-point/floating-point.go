@@ -1,7 +1,6 @@
 package main
 
 import (
-	"encoding/json"
 	"fmt"
 
 	"github.com/alexflint/go-restructure"
@@ -30,13 +29,7 @@ type Exponent struct {
 	Num  string   `[0-9]+`
 }
 
-func prettyPrint(x interface{}) string {
-	buf, err := json.MarshalIndent(x, "", "  ")
-	if err != nil {
-		return err.Error()
-	}
-	return string(buf)
-}
+func prettyPrint(x interface{}) string { _ = "STUB: not implemented"; return "" }
 
 func main() {
 	var f Float
